@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Ashmit
 
-<!--
-**ashmit-rath/ashmit-rath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Offensive Security / Red Team learner.
 
-Here are some ideas to get you started:
+Currently learning:
+- Networking fundamentals
+- Linux basics
+- TryHackMe labs
+- Enumeration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Goals:
+- Pentesting
+- Active Directory
+- Red Teaming
+
+Learning platforms:
+- TryHackMe
+- GitHub (notes + labs)
